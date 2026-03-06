@@ -1,0 +1,8 @@
+{
+  "token_type": "Bearer",
+  "issued_at": "1704067200000",
+  "client_id": "test-client-id",
+  "access_token": "mock-access-token-abc123",
+  "expires_in": "14399",
+  "status": "approved"
+}

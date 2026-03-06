@@ -1,0 +1,42 @@
+{
+  "RateResponse": {
+    "Response": {
+      "ResponseStatus": {
+        "Code": "1",
+        "Description": "Success"
+      }
+    },
+    "RatedShipment": [
+      {
+        "Service": { "Code": "03" },
+        "TotalCharges": {
+          "CurrencyCode": "USD",
+          "MonetaryValue": "12.45"
+        },
+        "GuaranteedDelivery": {
+          "BusinessDaysInTransit": "5"
+        }
+      },
+      {
+        "Service": { "Code": "02" },
+        "TotalCharges": {
+          "CurrencyCode": "USD",
+          "MonetaryValue": "24.90"
+        },
+        "GuaranteedDelivery": {
+          "BusinessDaysInTransit": "2"
+        }
+      },
+      {
+        "Service": { "Code": "01" },
+        "TotalCharges": {
+          "CurrencyCode": "USD",
+          "MonetaryValue": "45.00"
+        },
+        "GuaranteedDelivery": {
+          "BusinessDaysInTransit": "1"
+        }
+      }
+    ]
+  }
+}
